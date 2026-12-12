@@ -13209,3 +13209,4 @@ timestamp,count,gauge_estimate,status,note
 2026-12-12T11:25:00+01:00,0,0,green,gauge only
 2026-12-12T11:30:00+01:00,0,0,green,gauge only
 2026-12-12T11:35:23+01:00,0,0,green,gauge only
+2026-12-12T11:40:01+01:00,0,0,green,gauge only
