@@ -14387,3 +14387,4 @@ timestamp,count,gauge_estimate,status,note
 2026-12-18T16:05:00+01:00,155,0,green,ocr/gauge mismatch
 2026-12-18T16:10:00+01:00,158,0,green,ocr/gauge mismatch
 2026-12-18T16:15:00+01:00,156,0,green,ocr/gauge mismatch
+2026-12-18T16:20:00+01:00,163,0,green,ocr/gauge mismatch
