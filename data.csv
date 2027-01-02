@@ -17135,3 +17135,4 @@ timestamp,count,gauge_estimate,status,note
 2027-01-02T11:40:00+01:00,133,0,green,ocr/gauge mismatch
 2027-01-02T11:45:01+01:00,134,0,green,ocr/gauge mismatch
 2027-01-02T11:50:00+01:00,134,0,green,ocr/gauge mismatch
+2027-01-02T11:55:00+01:00,131,0,green,ocr/gauge mismatch
